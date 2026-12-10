@@ -1,0 +1,45 @@
+{
+	"$schema": "https://www.schemastore.org/package.json",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"build": "vite build",
+		"dev": "vite"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.3",
+		"@laravel/vite-plugin-wayfinder": "^0.1.11",
+		"@tailwindcss/vite": "^4.0.0",
+		"@types/react": "^19.3.0",
+		"@types/react-dom": "^19.3.0",
+		"concurrently": "^10.0.3",
+		"laravel-vite-plugin": "^3.1",
+		"playwright": "^1.64.1",
+		"postcss": "^8.5.31",
+		"postcss-preset-mantine": "^1.18.0",
+		"postcss-simple-vars": "^7.0.1",
+		"prettier": "^3.9.10",
+		"prettier-plugin-blade": "^3.3.3",
+		"prettier-plugin-tailwindcss": "^0.8.1",
+		"tailwindcss": "^4.0.0",
+		"typescript": "^7.0.2",
+		"vite": "^8.0.0"
+	},
+	"optionalDependencies": {
+		"@laravel/multiplex": "^0.4.1"
+	},
+	"dependencies": {
+		"@inertiajs/core": "3.9.1",
+		"@inertiajs/react": "^3.9.1",
+		"@inertiajs/vite": "^3.9.1",
+		"@mantine/core": "^9.7.4",
+		"@mantine/hooks": "^9.7.4",
+		"@mantine/notifications": "^9.7.4",
+		"@phosphor-icons/react": "^2.1.10",
+		"@vitejs/plugin-react": "^6.1.2",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1",
+		"tailwind-preset-mantine": "^4.1.0"
+	}
+}

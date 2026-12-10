@@ -1,0 +1,8 @@
+{
+	"files.associations": {
+		"*.css": "tailwindcss"
+	},
+	"[css][typescript][typescriptreact][json]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	}
+}

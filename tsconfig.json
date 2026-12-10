@@ -1,0 +1,9 @@
+{
+	"include": ["resources/js/**/*.ts", "resources/js/**/*.tsx"],
+	"compilerOptions": {
+		"jsx": "react-jsx",
+		"paths": {
+			"@/*": ["./resources/js/*"]
+		}
+	}
+}
